@@ -1,0 +1,5 @@
+Title: False positive signals
+Category: classification
+Source: https://exoplanetarchive.ipac.caltech.edu/docs/TableColumnDescriptors.html
+
+A false positive is a signal that resembles a planetary transit but has another explanation. Examples include eclipsing binary stars, contamination by an unrelated eclipsing binary in the background, stellar variability and artifacts introduced by the instrument. Follow-up and vetting help distinguish these signals from planets.

@@ -1,0 +1,7 @@
+Title: Types of exoplanets
+Category: planet_properties
+Source: https://science.nasa.gov/exoplanets/planet-types/
+
+Exoplanets include gas giants, Neptune-like planets, super-Earths and terrestrial worlds. Gas giants resemble Jupiter or Saturn; a hot Jupiter is a giant planet close to its star. Neptune-like planets resemble the ice giants of the Solar System.
+
+Super-Earths are more massive than Earth but lighter than Neptune; the name does not guarantee Earth-like conditions or a rocky composition. Terrestrial worlds are broadly rocky planets. Size alone does not establish whether a planet can support life.

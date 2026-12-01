@@ -1,0 +1,5 @@
+Title: Transiting Exoplanet Survey Satellite (TESS)
+Category: space_missions
+Source: https://science.nasa.gov/mission/tess/
+
+TESS stands for Transiting Exoplanet Survey Satellite. NASA launched this space telescope on April 18, 2018. It uses visible-light measurements to search for exoplanets through changes in the brightness of stars. Its observations also help study other variable astronomical objects.

@@ -1,0 +1,7 @@
+Title: Habitable zones and liquid water
+Category: habitability
+Source: https://science.nasa.gov/resource/what-is-the-habitable-zone/
+
+A habitable zone is the range of distances from a star where a planet with an appropriate atmosphere could maintain liquid water on its surface. Being in this zone does not prove that liquid water, breathable air, or life actually exists.
+
+The location of a habitable zone depends on the star. Hotter, brighter stars generally have habitable zones farther away, while cooler stars can have zones much closer to them.

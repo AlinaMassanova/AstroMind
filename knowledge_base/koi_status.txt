@@ -1,0 +1,5 @@
+Title: Kepler Objects of Interest: dispositions
+Category: classification
+Source: https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html
+
+A Kepler Object of Interest (KOI) identifies a target with a transit-like signal considered worthy of investigation. In the archive, CANDIDATE indicates a possible planet; CONFIRMED identifies objects also included in the confirmed planet table; FALSE POSITIVE marks a signal that did not pass the relevant vetting. NOT DISPOSITIONED is another possible archive status. Labels can change as analysis proceeds.

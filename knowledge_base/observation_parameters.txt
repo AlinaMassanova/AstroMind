@@ -1,0 +1,7 @@
+Title: Kepler transit and planetary parameters
+Category: planet_properties
+Source: https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html
+
+koi_period is the orbital period in days; koi_duration measures transit length in hours; koi_depth describes the relative brightness drop in parts per million (ppm). koi_prad gives the estimated planet radius in Earth radii.
+
+koi_teq is the estimated equilibrium temperature in kelvin under simplifying assumptions. It is not a measured surface temperature. koi_insol gives received stellar flux relative to Earth’s solar irradiation.

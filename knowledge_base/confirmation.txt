@@ -1,0 +1,7 @@
+Title: How scientists confirm planets
+Category: classification
+Source: https://science.nasa.gov/universe/exoplanets/how-do-you-find-and-confirm-a-planet-10-things-about-the-search-for-exoplanets/
+
+A planet-like signal does not by itself establish the existence of a planet. Researchers test alternative explanations and scrutinize the observations. Independent observations or another detection technique, such as radial velocity following a transit discovery, can provide supporting evidence.
+
+Validation uses rigorous analysis to rule out plausible alternatives. Researchers document their results in scientific publications. A machine learning label alone is not a substitute for the observational evidence and scientific vetting required for confirmation.

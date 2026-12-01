@@ -1,0 +1,373 @@
+text,category,split
+What does candidate status indicate?,classification,train
+Why was this signal labeled a false positive?,classification,train
+Is this observation classified as a confirmed planet?,classification,train
+Explain the predicted class of the object.,classification,train
+Can the algorithm distinguish a real planet from an impostor?,classification,train
+What does the confidence score of the classifier mean?,classification,train
+Why did the random forest select this label?,classification,train
+Which class has the highest predicted probability?,classification,train
+Can a planetary candidate eventually become confirmed?,classification,train
+How reliable is this particular model prediction?,classification,train
+Is the machine learning result proof of discovery?,classification,train
+What does the disposition field represent?,classification,train
+Why is the observation rejected as a planet?,classification,train
+How should I interpret the classification probabilities?,classification,train
+What is the difference between confirmed and candidate status?,classification,train
+Could this object be incorrectly classified?,classification,train
+Is the predicted class certain or provisional?,classification,train
+What does false positive mean in this catalog?,classification,train
+Why do the predicted and actual labels disagree?,classification,train
+Does a high model confidence guarantee a correct classification?,classification,train
+Which outcome did the classifier assign to my data?,classification,train
+What evidence is needed to validate a planet candidate?,classification,train
+Can the status change after a follow-up observation?,classification,train
+How do astronomers rule out a false alarm?,classification,train
+What does it mean when an object is not yet validated?,classification,train
+Why are some Kepler objects still listed as candidates?,classification,train
+Is this a genuine detection or a false alarm?,classification,train
+How can I interpret an uncertain prediction?,classification,train
+Explain why the model thinks this is a false positive.,classification,train
+What are the possible classification labels?,classification,train
+How many categories does the prediction model use?,classification,train
+What if the candidate and confirmed scores are nearly equal?,classification,train
+Can a binary star be mistaken for a planetary signal?,classification,train
+Why might an eclipsing binary be a false positive?,classification,train
+Does the predicted disposition match the catalog label?,classification,train
+Should I trust the predicted status of this object?,classification,train
+What is the distinction between a candidate and a rejected signal?,classification,train
+How accurate is the exoplanet classifier?,classification,train
+What is the meaning of the model output?,classification,train
+What happens when the model assigns low confidence?,classification,train
+Could the signal be caused by an instrumental false alarm?,classification,train
+Why is scientific confirmation different from a machine learning prediction?,classification,train
+How can an apparent planet turn out to be a false detection?,classification,train
+Can you explain the label for this observation?,classification,train
+What does a confirmed disposition tell me?,classification,train
+Is the classification based on the input measurements?,classification,train
+What does a 70 percent confidence score indicate?,classification,train
+Which category would you assign to these observations?,classification,train
+Why do candidate signals require additional validation?,classification,train
+What is the chance that this prediction is wrong?,classification,train
+How does the transit method reveal distant planets?,detection_methods,train
+Explain the radial velocity technique.,detection_methods,train
+How can astronomers discover a planet without seeing it directly?,detection_methods,train
+Why does a star dim periodically during a transit?,detection_methods,train
+How are exoplanets found using stellar wobble?,detection_methods,train
+What is gravitational microlensing and how does it work?,detection_methods,train
+How does direct imaging separate planet light from starlight?,detection_methods,train
+What can a light curve reveal about a transiting object?,detection_methods,train
+Explain how the Doppler effect detects an orbiting planet.,detection_methods,train
+How do scientists measure changes in stellar brightness?,detection_methods,train
+What is the astrometric detection technique?,detection_methods,train
+How does gravitational lensing magnify a background star?,detection_methods,train
+Why are repeated dips in a light curve useful for planet searches?,detection_methods,train
+Can a planet be discovered by monitoring its host star's motion?,detection_methods,train
+What methods can astronomers use to detect exoplanets?,detection_methods,train
+How do you detect a planet using transit photometry?,detection_methods,train
+How is the radial velocity of a star measured?,detection_methods,train
+What is the advantage of combining transit and Doppler observations?,detection_methods,train
+How do coronagraphs help directly image planets?,detection_methods,train
+How does the timing of pulsar signals reveal planets?,detection_methods,train
+Can astronomers find planets using variations in transit timing?,detection_methods,train
+Why must a planetary orbit align with our line of sight for a transit?,detection_methods,train
+How do researchers detect subtle periodic signals in telescope data?,detection_methods,train
+What is the difference between direct and indirect detection methods?,detection_methods,train
+How does a planet's gravity influence the motion of its host star?,detection_methods,train
+Why are some planets easier to detect through the transit technique?,detection_methods,train
+How can starlight spectra reveal a planet's gravitational pull?,detection_methods,train
+How does a spectrograph detect Doppler shifts?,detection_methods,train
+What is the principle behind the wobble method?,detection_methods,train
+What is photometry in the context of planet discovery?,detection_methods,train
+How can a brightness dip be measured from a telescope?,detection_methods,train
+What happens to a light curve when a planet crosses its star?,detection_methods,train
+How can astronomers use a gravitational lens to discover a planet?,detection_methods,train
+Which technique works for planets that do not transit their star?,detection_methods,train
+How does measuring a star's position help find orbiting planets?,detection_methods,train
+How can a planet be photographed despite the glare of its star?,detection_methods,train
+What are the limitations of detecting planets by stellar dimming?,detection_methods,train
+What are the advantages of the radial velocity method?,detection_methods,train
+Why is precise timing important in the transit detection method?,detection_methods,train
+How do astronomers search for periodicity in a light curve?,detection_methods,train
+What is a secondary eclipse observation technique?,detection_methods,train
+How do scientists use transit spectroscopy to study planets?,detection_methods,train
+How can a shift in spectral lines indicate an orbiting body?,detection_methods,train
+Explain how microlensing events are observed.,detection_methods,train
+How does a telescope measure the brightness of a distant star over time?,detection_methods,train
+What is the purpose of a coronagraph in a planet search?,detection_methods,train
+How are transits observed from Earth?,detection_methods,train
+Which detection method measures changes in a star's position?,detection_methods,train
+How do scientists identify a transit in noisy photometric data?,detection_methods,train
+Why does the radial velocity signal vary over an orbit?,detection_methods,train
+Could liquid water exist on the surface of this world?,habitability,train
+What conditions make an exoplanet habitable?,habitability,train
+Could humans survive on a planet like this?,habitability,train
+Explain the concept of the Goldilocks zone.,habitability,train
+Is there a possibility of extraterrestrial life here?,habitability,train
+What is the habitable zone around a star?,habitability,train
+Could an alien organism live on this world?,habitability,train
+How does stellar radiation affect the chance of life?,habitability,train
+Would the surface be suitable for human settlement?,habitability,train
+What are biosignatures in an exoplanet atmosphere?,habitability,train
+Could oceans remain liquid at this temperature?,habitability,train
+Can a rocky world outside the habitable zone support life?,habitability,train
+What environmental conditions are necessary for living organisms?,habitability,train
+Does being in the habitable zone guarantee that life exists?,habitability,train
+Could a thick atmosphere make a planet suitable for life?,habitability,train
+How important is atmospheric pressure for surface water?,habitability,train
+Is an Earth-sized planet necessarily habitable?,habitability,train
+What makes a planet potentially suitable for colonization?,habitability,train
+Could microbial life survive under an icy surface?,habitability,train
+Why do scientists search for water when looking for life?,habitability,train
+Could a planet around a red dwarf support a biosphere?,habitability,train
+How do stellar flares affect habitability?,habitability,train
+Can a tidally locked planet have a habitable region?,habitability,train
+What chemical signs could indicate biological activity?,habitability,train
+Is there enough energy for life to develop on a distant world?,habitability,train
+Could life exist on a moon orbiting a gas giant?,habitability,train
+What are the requirements for a breathable atmosphere?,habitability,train
+Can a planet with no oxygen still host microbial life?,habitability,train
+How do researchers evaluate the potential habitability of exoplanets?,habitability,train
+Could humans live there without protective equipment?,habitability,train
+How does a greenhouse effect influence habitable conditions?,habitability,train
+Can liquid water exist beneath an ice-covered surface?,habitability,train
+What factors make a planet hostile to life?,habitability,train
+How does distance from the host star influence habitability?,habitability,train
+Could a super-Earth have conditions favorable to life?,habitability,train
+What is the difference between habitable and inhabited?,habitability,train
+Why is a stable climate important for living organisms?,habitability,train
+Can extreme temperatures prevent a planet from hosting life?,habitability,train
+Is the presence of water sufficient evidence for life?,habitability,train
+What would make an exoplanet a promising target for biosignature searches?,habitability,train
+Could a planet with intense radiation maintain a biosphere?,habitability,train
+Can life develop without sunlight on an exoplanet?,habitability,train
+How do scientists search for evidence of living organisms beyond Earth?,habitability,train
+What is the inner edge of a star's habitable zone?,habitability,train
+Could a planet at the outer edge of the habitable zone have oceans?,habitability,train
+Would low gravity affect the ability of humans to inhabit a planet?,habitability,train
+Could a world with a dense carbon dioxide atmosphere be habitable?,habitability,train
+What does potentially habitable mean in astronomy?,habitability,train
+Is this environment too harsh for life as we know it?,habitability,train
+What would be needed to build a human colony on another world?,habitability,train
+What is the orbital period of this planet?,planet_properties,train
+Explain the meaning of transit depth in parts per million.,planet_properties,train
+How large is the planet compared with Earth?,planet_properties,train
+What does equilibrium temperature measure?,planet_properties,train
+What is the radius of the host star?,planet_properties,train
+Explain stellar surface gravity and log g.,planet_properties,train
+What is the mass of this exoplanet?,planet_properties,train
+How is a planet's average density defined?,planet_properties,train
+What is the difference between a rocky planet and a gas giant?,planet_properties,train
+What does the incident stellar flux parameter represent?,planet_properties,train
+How hot is the surface of the host star?,planet_properties,train
+What is the duration of a planetary transit in hours?,planet_properties,train
+What does a radius of two Earth radii mean?,planet_properties,train
+How do we interpret the effective temperature of a star?,planet_properties,train
+What is orbital eccentricity?,planet_properties,train
+What is the inclination of the planet's orbit?,planet_properties,train
+How far is the planet from its parent star?,planet_properties,train
+What is the composition of a super-Earth?,planet_properties,train
+What are the physical characteristics of a mini-Neptune?,planet_properties,train
+What is a hot Jupiter?,planet_properties,train
+How do the mass and radius determine planetary density?,planet_properties,train
+What are the units of the orbital period column?,planet_properties,train
+Explain the difference between equilibrium and surface temperature.,planet_properties,train
+What is a planet's semi-major axis?,planet_properties,train
+How can I convert a planet radius from Earth radii to kilometers?,planet_properties,train
+What is the meaning of a solar radius?,planet_properties,train
+How does the size of the star compare with the size of the planet?,planet_properties,train
+What is the effective temperature of a cool red dwarf?,planet_properties,train
+What does the insolation flux column mean?,planet_properties,train
+How is the transit duration related to orbital speed?,planet_properties,train
+What is the diameter of an exoplanet with this radius?,planet_properties,train
+Which physical parameters describe an exoplanet's orbit?,planet_properties,train
+What is the atmospheric composition of a gas planet?,planet_properties,train
+How does orbital distance affect equilibrium temperature?,planet_properties,train
+What is the surface gravity of this star?,planet_properties,train
+What does the catalog value for stellar radius indicate?,planet_properties,train
+How long is a year on this exoplanet?,planet_properties,train
+What is the relationship between planet mass and size?,planet_properties,train
+Why do some planets have very short orbital periods?,planet_properties,train
+What is the ratio of a planet's radius to its star's radius?,planet_properties,train
+What is the meaning of a transit depth of 500 ppm?,planet_properties,train
+How much stellar energy does this planet receive compared with Earth?,planet_properties,train
+What does a high eccentricity orbit look like?,planet_properties,train
+What is the temperature difference between stars and planets?,planet_properties,train
+What is a sub-Neptune planet?,planet_properties,train
+How does a planet's radius relate to its transit depth?,planet_properties,train
+What is the average density of a rocky world?,planet_properties,train
+What does the stellar metallicity parameter measure?,planet_properties,train
+How are orbital periods expressed in days?,planet_properties,train
+What is the difference between planetary mass and weight?,planet_properties,train
+What was the goal of NASA's Kepler mission?,space_missions,train
+When did the Kepler spacecraft launch?,space_missions,train
+What is the Transiting Exoplanet Survey Satellite?,space_missions,train
+How does the TESS observatory survey the sky?,space_missions,train
+Tell me about the James Webb Space Telescope mission.,space_missions,train
+Why did the Kepler telescope stop operating?,space_missions,train
+What is the difference between Kepler and the K2 mission?,space_missions,train
+Which instruments are carried by the TESS spacecraft?,space_missions,train
+What was the purpose of the Hubble observatory?,space_missions,train
+What is the European CHEOPS satellite designed to study?,space_missions,train
+Explain the scientific goals of the PLATO mission.,space_missions,train
+What will the Nancy Grace Roman Space Telescope study?,space_missions,train
+What is the Gaia space observatory used for?,space_missions,train
+Where is the James Webb telescope located?,space_missions,train
+Who operates the Kepler space telescope?,space_missions,train
+How long did the original Kepler mission last?,space_missions,train
+What is the main target of the TESS mission?,space_missions,train
+How does NASA collect observations with the Kepler spacecraft?,space_missions,train
+Which space telescope searches for planets near bright stars?,space_missions,train
+What is the purpose of ESA's Ariel mission?,space_missions,train
+What are the primary instruments of JWST?,space_missions,train
+Why was the Kepler spacecraft repurposed for K2?,space_missions,train
+What is the history of the Kepler observatory?,space_missions,train
+How many cameras are on the TESS satellite?,space_missions,train
+What type of orbit does the TESS spacecraft use?,space_missions,train
+What are the scientific objectives of the Roman mission?,space_missions,train
+Which space agency launched the CHEOPS spacecraft?,space_missions,train
+When did the James Webb Space Telescope launch?,space_missions,train
+What is the difference between the Hubble and Webb observatories?,space_missions,train
+How does the PLATO mission plan to study planetary systems?,space_missions,train
+What is the mission of the Spitzer Space Telescope?,space_missions,train
+Why did NASA build the Kepler telescope?,space_missions,train
+What region of the sky did the Kepler mission observe?,space_missions,train
+How does TESS divide the sky into survey sectors?,space_missions,train
+What is the purpose of the NASA Exoplanet Archive?,space_missions,train
+Which mission produced the Kepler objects of interest catalog?,space_missions,train
+What happened to the Kepler spacecraft reaction wheels?,space_missions,train
+What are the goals of the K2 observing campaign?,space_missions,train
+How does the Webb observatory study planetary atmospheres?,space_missions,train
+What makes TESS different from the original Kepler mission?,space_missions,train
+Which NASA missions have contributed to exoplanet discoveries?,space_missions,train
+What is the name of the telescope that discovered many Kepler candidates?,space_missions,train
+Which satellite was launched to characterize known exoplanets?,space_missions,train
+What is the role of the Roman observatory in future planet surveys?,space_missions,train
+Which observatory is equipped for infrared spectroscopy of exoplanets?,space_missions,train
+Why is the Webb telescope positioned near the second Lagrange point?,space_missions,train
+What kind of data does the Gaia mission collect?,space_missions,train
+Who manages the NASA TESS mission?,space_missions,train
+What is the expected scientific role of Ariel?,space_missions,train
+Which spacecraft was used for the K2 campaign?,space_missions,train
+How do I bake a chocolate cake?,off_topic,train
+Can you recommend a new smartphone?,off_topic,train
+What is the best way to learn Java?,off_topic,train
+Where can I buy a winter coat?,off_topic,train
+How do I make a cup of coffee?,off_topic,train
+Recommend a romantic movie for the weekend.,off_topic,train
+How do I cook rice without burning it?,off_topic,train
+What is the weather forecast for tomorrow?,off_topic,train
+How can I write a professional resume?,off_topic,train
+What is the price of a used bicycle?,off_topic,train
+Tell me a joke about cats.,off_topic,train
+How do I improve my English grammar?,off_topic,train
+Can you explain the rules of basketball?,off_topic,train
+What is the best laptop for video editing?,off_topic,train
+How do I train for a marathon?,off_topic,train
+What are some good pasta recipes?,off_topic,train
+How do I calculate the area of a triangle?,off_topic,train
+Recommend a restaurant for dinner.,off_topic,train
+What is the capital of Canada?,off_topic,train
+How can I fix my broken headphones?,off_topic,train
+What should I wear to a job interview?,off_topic,train
+Can you translate this sentence into French?,off_topic,train
+How do I build a website with HTML?,off_topic,train
+What is the plot of this television series?,off_topic,train
+How do I tune a guitar?,off_topic,train
+What is the current price of Bitcoin?,off_topic,train
+How can I organize my daily schedule?,off_topic,train
+What is the difference between debit and credit cards?,off_topic,train
+How do I choose a sunscreen for summer?,off_topic,train
+Can you recommend a book about cooking?,off_topic,train
+How can I find a good apartment to rent?,off_topic,train
+What is the best way to clean a kitchen?,off_topic,train
+How do I connect my printer to WiFi?,off_topic,train
+What is the meaning of this song lyric?,off_topic,train
+How can I learn to play chess?,off_topic,train
+What is the difference between a DSLR and a phone camera?,off_topic,train
+How do I prepare for a driving test?,off_topic,train
+Can you help me write a birthday message?,off_topic,train
+How do I repair a leaking faucet?,off_topic,train
+What are the ingredients of pancakes?,off_topic,train
+How do I install a software update on my computer?,off_topic,train
+Can you recommend a video game for beginners?,off_topic,train
+What is the best route to the city center?,off_topic,train
+How do I improve my swimming technique?,off_topic,train
+What is the latest fashion trend?,off_topic,train
+What is the radius of a circle with area 25?,off_topic,train
+What is an orbital sander used for in woodworking?,off_topic,train
+How do I classify customer complaints in a spreadsheet?,off_topic,train
+What is a candidate in a job interview?,off_topic,train
+How do I detect spam emails in my inbox?,off_topic,train
+What makes the algorithm favor the rejected category over the other labels?,classification,test
+Does an object marked as provisional count as an established discovery?,classification,test
+The archive says planet but the model says otherwise; how should I read that?,classification,test
+What information could turn this unverified KOI into an accepted exoplanet?,classification,test
+Could two eclipsing stars explain an apparent detection instead of a planet?,classification,test
+How much faith should I put in the output of the forest classifier?,classification,test
+What separates a validated world from an unverified signal?,classification,test
+Why might the pipeline mistake noise for a real world?,classification,test
+"My prediction scores are 0.42, 0.40 and 0.18. Is the result decisive?",classification,test
+What are the meanings of the three dispositions in the KOI table?,classification,test
+Does a label from the algorithm establish the existence of the planet?,classification,test
+How do researchers decide whether a suspected world is genuine?,classification,test
+How can a tiny repeated reduction in a star's light betray an orbiting world?,detection_methods,test
+Can a planet's presence be inferred by tracking redshifts and blueshifts?,detection_methods,test
+Describe the technique that relies on the gravity of a foreground star bending light.,detection_methods,test
+How do researchers photograph a faint companion next to a brilliant star?,detection_methods,test
+What discovery technique uses minute displacements of the host star on the sky?,detection_methods,test
+What sort of alignment is required to see a planet pass in front of its sun?,detection_methods,test
+Which search approach monitors the brightness of stars at regular intervals?,detection_methods,test
+How can the arrival times of signals from a pulsar reveal an unseen companion?,detection_methods,test
+Why does the star move toward and away from the observer in Doppler searches?,detection_methods,test
+How do observers pick out a repeating dip from noisy brightness measurements?,detection_methods,test
+What is the role of blocking starlight when looking for a planet's own light?,detection_methods,test
+Could an unseen world be found by tracking variations in when another planet crosses its star?,detection_methods,test
+Might a distant world have an environment where microbes can flourish?,habitability,test
+Would an ocean evaporate on a planet receiving too much stellar radiation?,habitability,test
+What would prevent settlers from surviving unprotected on another world?,habitability,test
+How do researchers identify chemical evidence of biology in a planet's air?,habitability,test
+Could a frozen world with an underground ocean harbor organisms?,habitability,test
+Does receiving the same amount of sunlight as Earth imply a life-friendly climate?,habitability,test
+Where around a sun could surface water remain neither frozen nor boiling?,habitability,test
+Would repeated powerful flares make a planet a poor home for organisms?,habitability,test
+Can a permanent day side and night side still allow a region suitable for life?,habitability,test
+Which worlds are most promising places to look for alien biology?,habitability,test
+Is a planet with a breathable atmosphere the same as a planet with confirmed life?,habitability,test
+Could an atmosphere trap enough heat to keep an otherwise cold world suitable for organisms?,habitability,test
+How many Earth diameters across is an object with a radius of three Earth radii?,planet_properties,test
+What does 12 days in the period field tell me about the planet's motion?,planet_properties,test
+What physical quantity does the number 800 K represent in koi_teq?,planet_properties,test
+How should I read an insolation value of 40 times Earth's?,planet_properties,test
+What is the quantity log g describing about the parent star?,planet_properties,test
+How do I interpret a light-loss value of 900 parts per million?,planet_properties,test
+What distinguishes a low-density gaseous world from a dense terrestrial one?,planet_properties,test
+Does a larger semi-major axis mean a wider orbit?,planet_properties,test
+What is the effective heat measurement for a star in kelvin?,planet_properties,test
+What does a transit lasting four hours describe?,planet_properties,test
+Is a stellar radius of 0.8 measured relative to the Sun?,planet_properties,test
+How is a planet's density related to its volume and mass?,planet_properties,test
+What caused NASA to end operations of its planet-hunting Kepler spacecraft?,space_missions,test
+Which observatory surveys the whole sky in sectors to find nearby transiting worlds?,space_missions,test
+Why was the K2 observing program created?,space_missions,test
+What makes Webb useful for measuring the spectra of distant planetary atmospheres?,space_missions,test
+What was ESA trying to achieve with the CHEOPS satellite?,space_missions,test
+What scientific discoveries did the Spitzer infrared observatory contribute?,space_missions,test
+Which mission is designed to measure positions and motions of stars across the Milky Way?,space_missions,test
+How will the Roman telescope contribute to the study of extrasolar planets?,space_missions,test
+Which space observatory is planned to survey the atmospheres of many worlds for ESA?,space_missions,test
+What part of the sky was monitored by the original Kepler telescope?,space_missions,test
+How does the PLATO spacecraft's science program differ from TESS?,space_missions,test
+What agency runs the Hubble observatory?,space_missions,test
+Suggest something quick to prepare for breakfast.,off_topic,test
+How do I get a stain out of a white shirt?,off_topic,test
+What are the steps to apply for a new passport?,off_topic,test
+Can you explain how to make a pivot table in Excel?,off_topic,test
+Which headphones should I get for listening to music?,off_topic,test
+How do I tell whether my houseplant needs watering?,off_topic,test
+How can I set up a password manager?,off_topic,test
+What is the best way to practice piano scales?,off_topic,test
+How do I calculate the diameter of a pizza?,off_topic,test
+What makes a person a strong candidate for a scholarship?,off_topic,test
+What temperature should I set the oven to for cookies?,off_topic,test
+How do I find the cheapest flight to a holiday destination?,off_topic,test

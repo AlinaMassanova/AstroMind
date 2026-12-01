@@ -1,0 +1,7 @@
+Title: Direct imaging and gravitational microlensing
+Category: detection_methods
+Source: https://science.nasa.gov/exoplanets/how-we-find-and-characterize/
+
+Direct imaging attempts to capture light from an exoplanet itself. Blocking or suppressing the much brighter host star makes faint nearby planets easier to see. Young, hot giant planets are often more favorable targets for imaging.
+
+Gravitational microlensing occurs when a foreground star bends and magnifies the light of a more distant star. A planet around the foreground star can produce an additional temporary change in brightness, revealing its presence.

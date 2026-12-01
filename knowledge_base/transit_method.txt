@@ -1,0 +1,7 @@
+Title: The transit method
+Category: detection_methods
+Source: https://science.nasa.gov/exoplanets/whats-a-transit/
+
+A transit occurs when an orbiting planet crosses the visible face of its host star from the observer’s perspective. It temporarily blocks some starlight, creating a dip in a light curve, which records brightness over time.
+
+Repeated transit dips can reveal an orbital period. Transit depth and the size of the host star help estimate the size of the planet. Light passing through the atmosphere during a transit may reveal atmospheric properties.

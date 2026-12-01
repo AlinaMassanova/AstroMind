@@ -1,0 +1,5 @@
+Title: Radial velocity and Doppler spectroscopy
+Category: detection_methods
+Source: https://science.nasa.gov/resource/the-search-for-other-earths-fact-sheet/
+
+The gravity of an orbiting planet causes its star to move. The radial velocity technique detects changes in the star’s velocity along the observer’s line of sight by measuring Doppler shifts in its spectrum. This technique can constrain planetary mass and help check transit discoveries.

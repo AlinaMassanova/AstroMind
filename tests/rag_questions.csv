@@ -1,0 +1,21 @@
+id,question,expected_answer,expected_file
+1,What is an exoplanet?,A planet outside the Solar System.,exoplanet_basics.txt
+2,Why is it hard to see distant planets directly?,They are distant and host stars are much brighter.,exoplanet_basics.txt
+3,What happens to stellar brightness during a transit?,It decreases temporarily as the planet blocks starlight.,transit_method.txt
+4,How can repeated dips in a light curve help astronomers?,They can reveal the orbital period.,transit_method.txt
+5,What does radial velocity measure?,Changes in stellar line-of-sight velocity through Doppler shifts.,radial_velocity.txt
+6,How does gravitational microlensing reveal a planet?,A planet produces an additional temporary brightness change during a lensing event.,imaging_lensing.txt
+7,How does direct imaging deal with bright host stars?,It suppresses or blocks the star's light to see faint planets.,imaging_lensing.txt
+8,What is a false positive signal?,A planet-like transit signal with another explanation such as an eclipsing binary or instrumental artifact.,false_positives.txt
+9,Can a machine learning label alone confirm a planet?,No; scientific vetting and observational evidence are needed.,confirmation.txt
+10,What does CANDIDATE mean in the Kepler archive?,A possible planet that is not yet confirmed.,koi_status.txt
+11,What does CONFIRMED mean in the Kepler catalog?,Objects also included in the confirmed planet table.,koi_status.txt
+12,In what units is koi_depth recorded?,Parts per million (ppm).,observation_parameters.txt
+13,Is koi_teq a measured planetary surface temperature?,No; it is an estimated equilibrium temperature in kelvin.,observation_parameters.txt
+14,What does koi_srad represent?,Stellar radius relative to the Sun.,stellar_parameters.txt
+15,Does the name super-Earth guarantee Earth-like conditions?,No; it describes a mass category and does not guarantee Earth-like conditions.,planet_types.txt
+16,What is a habitable zone?,The range of distances where liquid surface water could exist with an appropriate atmosphere.,habitable_zone.txt
+17,Does being in a habitable zone prove life exists?,No; it does not prove water or life exists.,habitable_zone.txt
+18,When was Kepler launched?,March 2009.,kepler_mission.txt
+19,Why was Kepler retired?,It ran out of fuel in 2018.,kepler_mission.txt
+20,When did NASA launch TESS?,April 18 2018.,tess_mission.txt

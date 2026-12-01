@@ -1,0 +1,73 @@
+text,category,split,predicted,confidence,accepted
+What makes the algorithm favor the rejected category over the other labels?,classification,test,classification,0.6558768514039526,True
+Does an object marked as provisional count as an established discovery?,classification,test,classification,0.6030259803264089,True
+The archive says planet but the model says otherwise; how should I read that?,classification,test,classification,0.4807426789514328,True
+What information could turn this unverified KOI into an accepted exoplanet?,classification,test,habitability,0.3729741232408787,False
+Could two eclipsing stars explain an apparent detection instead of a planet?,classification,test,detection_methods,0.29333373181298156,False
+How much faith should I put in the output of the forest classifier?,classification,test,classification,0.6597458133698384,True
+What separates a validated world from an unverified signal?,classification,test,classification,0.6081958115877505,True
+Why might the pipeline mistake noise for a real world?,classification,test,classification,0.3068458982396462,False
+"My prediction scores are 0.42, 0.40 and 0.18. Is the result decisive?",classification,test,classification,0.7560878287042629,True
+What are the meanings of the three dispositions in the KOI table?,classification,test,space_missions,0.2227097972982978,False
+Does a label from the algorithm establish the existence of the planet?,classification,test,classification,0.4146254890706616,False
+How do researchers decide whether a suspected world is genuine?,classification,test,off_topic,0.34470344254679763,False
+How can a tiny repeated reduction in a star's light betray an orbiting world?,detection_methods,test,detection_methods,0.804897066109559,True
+Can a planet's presence be inferred by tracking redshifts and blueshifts?,detection_methods,test,detection_methods,0.39408079835404514,False
+Describe the technique that relies on the gravity of a foreground star bending light.,detection_methods,test,detection_methods,0.6129405418692556,True
+How do researchers photograph a faint companion next to a brilliant star?,detection_methods,test,detection_methods,0.4566922711509384,True
+What discovery technique uses minute displacements of the host star on the sky?,detection_methods,test,detection_methods,0.4476111544065614,False
+What sort of alignment is required to see a planet pass in front of its sun?,detection_methods,test,planet_properties,0.33905392109023924,False
+Which search approach monitors the brightness of stars at regular intervals?,detection_methods,test,detection_methods,0.3722332254139221,False
+How can the arrival times of signals from a pulsar reveal an unseen companion?,detection_methods,test,detection_methods,0.46081506969041475,True
+Why does the star move toward and away from the observer in Doppler searches?,detection_methods,test,detection_methods,0.6290271582071928,True
+How do observers pick out a repeating dip from noisy brightness measurements?,detection_methods,test,detection_methods,0.6259064491516025,True
+What is the role of blocking starlight when looking for a planet's own light?,detection_methods,test,detection_methods,0.34415926081549786,False
+Could an unseen world be found by tracking variations in when another planet crosses its star?,detection_methods,test,detection_methods,0.49729375431660766,True
+Might a distant world have an environment where microbes can flourish?,habitability,test,habitability,0.5769729759802535,True
+Would an ocean evaporate on a planet receiving too much stellar radiation?,habitability,test,habitability,0.6213746167300329,True
+What would prevent settlers from surviving unprotected on another world?,habitability,test,habitability,0.7595862683253711,True
+How do researchers identify chemical evidence of biology in a planet's air?,habitability,test,habitability,0.32931860922926676,False
+Could a frozen world with an underground ocean harbor organisms?,habitability,test,habitability,0.8747387245668289,True
+Does receiving the same amount of sunlight as Earth imply a life-friendly climate?,habitability,test,habitability,0.5266703359784505,True
+Where around a sun could surface water remain neither frozen nor boiling?,habitability,test,habitability,0.8461325713758231,True
+Would repeated powerful flares make a planet a poor home for organisms?,habitability,test,habitability,0.7840600137734518,True
+Can a permanent day side and night side still allow a region suitable for life?,habitability,test,habitability,0.8509704747462106,True
+Which worlds are most promising places to look for alien biology?,habitability,test,habitability,0.37940454967483833,False
+Is a planet with a breathable atmosphere the same as a planet with confirmed life?,habitability,test,habitability,0.8123859191237797,True
+Could an atmosphere trap enough heat to keep an otherwise cold world suitable for organisms?,habitability,test,habitability,0.970757383112539,True
+How many Earth diameters across is an object with a radius of three Earth radii?,planet_properties,test,planet_properties,0.6760686989405736,True
+What does 12 days in the period field tell me about the planet's motion?,planet_properties,test,planet_properties,0.41479941824345934,False
+What physical quantity does the number 800 K represent in koi_teq?,planet_properties,test,planet_properties,0.5058846045901105,True
+How should I read an insolation value of 40 times Earth's?,planet_properties,test,planet_properties,0.3206947236515671,False
+What is the quantity log g describing about the parent star?,planet_properties,test,planet_properties,0.5686774809591909,True
+How do I interpret a light-loss value of 900 parts per million?,planet_properties,test,planet_properties,0.3569331054058098,False
+What distinguishes a low-density gaseous world from a dense terrestrial one?,planet_properties,test,habitability,0.3108200382369416,False
+Does a larger semi-major axis mean a wider orbit?,planet_properties,test,planet_properties,0.6227949193430847,True
+What is the effective heat measurement for a star in kelvin?,planet_properties,test,planet_properties,0.45131692021163644,True
+What does a transit lasting four hours describe?,planet_properties,test,planet_properties,0.4356677451137207,False
+Is a stellar radius of 0.8 measured relative to the Sun?,planet_properties,test,planet_properties,0.7873466963384101,True
+How is a planet's density related to its volume and mass?,planet_properties,test,planet_properties,0.8618237854746886,True
+What caused NASA to end operations of its planet-hunting Kepler spacecraft?,space_missions,test,space_missions,0.7935022994582566,True
+Which observatory surveys the whole sky in sectors to find nearby transiting worlds?,space_missions,test,space_missions,0.7586323222083559,True
+Why was the K2 observing program created?,space_missions,test,space_missions,0.5167248238193277,True
+What makes Webb useful for measuring the spectra of distant planetary atmospheres?,space_missions,test,detection_methods,0.27667441700527623,False
+What was ESA trying to achieve with the CHEOPS satellite?,space_missions,test,space_missions,0.6918374409797974,True
+What scientific discoveries did the Spitzer infrared observatory contribute?,space_missions,test,space_missions,0.7979306933956956,True
+Which mission is designed to measure positions and motions of stars across the Milky Way?,space_missions,test,space_missions,0.5616117838026338,True
+How will the Roman telescope contribute to the study of extrasolar planets?,space_missions,test,space_missions,0.6997661412771373,True
+Which space observatory is planned to survey the atmospheres of many worlds for ESA?,space_missions,test,space_missions,0.9103047568189253,True
+What part of the sky was monitored by the original Kepler telescope?,space_missions,test,space_missions,0.9041484056198077,True
+How does the PLATO spacecraft's science program differ from TESS?,space_missions,test,space_missions,0.7736634002866059,True
+What agency runs the Hubble observatory?,space_missions,test,space_missions,0.7582698642863525,True
+Suggest something quick to prepare for breakfast.,off_topic,test,off_topic,0.5542403742610814,True
+How do I get a stain out of a white shirt?,off_topic,test,off_topic,0.7277045793171394,True
+What are the steps to apply for a new passport?,off_topic,test,off_topic,0.3724274494263974,False
+Can you explain how to make a pivot table in Excel?,off_topic,test,off_topic,0.612918162248341,True
+Which headphones should I get for listening to music?,off_topic,test,off_topic,0.44518062742183323,False
+How do I tell whether my houseplant needs watering?,off_topic,test,off_topic,0.8746870513116431,True
+How can I set up a password manager?,off_topic,test,off_topic,0.6179218323006298,True
+What is the best way to practice piano scales?,off_topic,test,off_topic,0.8391720368232336,True
+How do I calculate the diameter of a pizza?,off_topic,test,off_topic,0.6828992301525054,True
+What makes a person a strong candidate for a scholarship?,off_topic,test,classification,0.3689799700874429,False
+What temperature should I set the oven to for cookies?,off_topic,test,planet_properties,0.3315060293300746,False
+How do I find the cheapest flight to a holiday destination?,off_topic,test,off_topic,0.7181785059405947,True

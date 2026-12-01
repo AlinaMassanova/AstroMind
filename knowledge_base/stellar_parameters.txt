@@ -1,0 +1,5 @@
+Title: Kepler stellar parameters
+Category: planet_properties
+Source: https://exoplanetarchive.ipac.caltech.edu/docs/API_kepcandidate_columns.html
+
+koi_steff is the effective stellar temperature in kelvin. koi_srad is the stellar radius relative to the Sun. koi_slogg is the base-10 logarithm of surface gravitational acceleration in centimeters per second squared. Parameter uncertainties should be considered when interpreting these measurements.

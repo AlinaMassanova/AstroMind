@@ -1,0 +1,121 @@
+text,category
+Could liquid water exist here?,habitability
+Is there oxygen for humans?,habitability
+Is this a real planet?,classification
+What are signs of extraterrestrial life?,habitability
+What is gravitational microlensing?,detection_methods
+How large is this planet?,planet_properties
+What is the size of the host star?,planet_properties
+Why is the object still a candidate?,classification
+Could humans live on this planet?,habitability
+What is the price of Bitcoin?,off_topic
+Explain the exoplanet status,classification
+Explain equilibrium temperature,planet_properties
+What is the predicted class?,classification
+How does microlensing detect planets?,detection_methods
+What is the CHEOPS mission?,space_missions
+What is the Roman Space Telescope?,space_missions
+Recommend a restaurant,off_topic
+Is this object an exoplanet?,classification
+Explain the K2 mission,space_missions
+What is the weather today?,off_topic
+What is the mass of the planet?,planet_properties
+What makes a planet habitable?,habitability
+What is the Doppler method?,detection_methods
+What is a gas giant?,planet_properties
+Can life exist on exoplanets?,habitability
+Explain the model confidence,classification
+Why did the model choose this class?,classification
+What is the best laptop?,off_topic
+Explain the planet density,planet_properties
+Explain the JWST mission,space_missions
+Why does stellar brightness decrease?,detection_methods
+How far is the planet from its star?,planet_properties
+Explain radial velocity,detection_methods
+What is the PLATO mission?,space_missions
+Is the environment suitable for humans?,habitability
+How do I play football?,off_topic
+How are light curves analyzed?,detection_methods
+Could water remain liquid there?,habitability
+How can I lose weight?,off_topic
+Could this signal be a false positive?,classification
+Explain the astrometry method,detection_methods
+How can scientists detect planets?,detection_methods
+How hot is this exoplanet?,planet_properties
+How do we observe planetary transits?,detection_methods
+What does a space observatory do?,space_missions
+What was the purpose of the Kepler mission?,space_missions
+Explain the classification result,classification
+How does TESS collect data?,space_missions
+What does planet radius mean?,planet_properties
+How is reflected light detected?,detection_methods
+What is the Goldilocks zone?,habitability
+What is a transit signal?,detection_methods
+Is the classification accurate?,classification
+Explain the transit depth parameter,planet_properties
+How do planets affect stellar motion?,detection_methods
+How do I learn English?,off_topic
+What does confirmed status mean?,classification
+Is this planet suitable for life?,habitability
+How long is its orbital period?,planet_properties
+What is stellar temperature?,planet_properties
+What is the James Webb telescope?,space_missions
+Explain direct imaging,detection_methods
+How certain is the model?,classification
+Which telescope discovered this object?,space_missions
+How do I cook pasta?,off_topic
+How reliable is this prediction?,classification
+Can this planet be confirmed?,classification
+How does the Kepler spacecraft work?,space_missions
+What is a false positive?,classification
+What does the prediction tell us?,classification
+Why does a star periodically dim?,detection_methods
+Recommend a video game,off_topic
+Why was this object rejected?,classification
+What is the atmospheric composition?,planet_properties
+What should I wear tomorrow?,off_topic
+What is the Gaia spacecraft?,space_missions
+Can living organisms survive on it?,habitability
+Could alien life survive here?,habitability
+What is the Kepler telescope?,space_missions
+Can this planet support organisms?,habitability
+Explain the TESS mission,space_missions
+What is the orbital period?,planet_properties
+How do I make coffee?,off_topic
+What are the physical properties?,planet_properties
+Why was Kepler retired?,space_missions
+What is the habitable zone?,habitability
+Could this planet support a biosphere?,habitability
+Could this world support life?,habitability
+What is the best smartphone?,off_topic
+Does this world have habitable conditions?,habitability
+What is a super Earth?,planet_properties
+How can we detect invisible planets?,detection_methods
+Help me write a resume,off_topic
+How do scientists assess habitability?,habitability
+What is stellar surface gravity?,planet_properties
+How can I buy a car?,off_topic
+Which methods detect exoplanets?,detection_methods
+What causes periodic brightness changes?,detection_methods
+Tell me about fashion trends,off_topic
+What does candidate mean?,classification
+What conditions are necessary for life?,habitability
+What is the transit method?,detection_methods
+Why is this planet confirmed?,classification
+How does transit photometry work?,detection_methods
+How do I learn Java programming?,off_topic
+What instruments are aboard TESS?,space_missions
+What does NASA study?,space_missions
+How do I bake a cake?,off_topic
+What is the incident stellar flux?,planet_properties
+Tell me about the Hubble telescope,space_missions
+When was Kepler launched?,space_missions
+What is your favorite song?,off_topic
+How are exoplanets discovered?,detection_methods
+What is the radius of this planet?,planet_properties
+What is a rocky planet?,planet_properties
+Tell me a funny joke,off_topic
+What is the probability of each class?,classification
+Tell me about NASA space missions,space_missions
+Is this planet suitable for colonization?,habitability
+Recommend a movie,off_topic

@@ -1,0 +1,7 @@
+Title: Kepler and K2 space telescope
+Category: space_missions
+Source: https://science.nasa.gov/mission/kepler/in-depth/
+
+NASA launched Kepler in March 2009 to search for planets around other stars. It monitored stellar brightness to detect planetary transits, including signals from Earth-size planets. Its extended mission was known as K2.
+
+Kepler was retired in October 2018 after its fuel ran out. Its archived measurements remain useful for studying exoplanets.

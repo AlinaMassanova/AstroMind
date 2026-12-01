@@ -1,0 +1,7 @@
+Title: Exoplanet basics
+Category: classification
+Source: https://science.nasa.gov/exoplanets/facts/
+
+An exoplanet is a planet outside the Solar System. Many orbit stars other than the Sun. Astronomers usually study these worlds indirectly because they are distant and their stars are much brighter than they are.
+
+The earliest confirmed exoplanet discoveries date to the 1990s. Astronomers use observations such as changes in stellar brightness and motion to identify planets. Spectroscopy can provide clues about their atmospheres.
